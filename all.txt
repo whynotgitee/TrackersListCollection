@@ -74,6 +74,8 @@ https://tr.abiir.top:443/announce
 
 https://tr.abir.ga:443/announce
 
+https://tr.burnabyhighstar.com:443/announce
+
 https://tr.nyacat.pw:443/announce
 
 https://track3r.site:443/announce
@@ -212,7 +214,11 @@ udp://tracker.evergarden.uk:1914/announce
 
 udp://tracker.farted.net:6969/announce
 
+udp://tracker.fastpeer.top:6969/announce
+
 udp://tracker.filemail.com:6969/announce
+
+udp://tracker.flatuslifir.is:6969/announce
 
 udp://tracker.fnix.net:6969/announce
 
